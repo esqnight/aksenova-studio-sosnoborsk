@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AKSENOVA STUDIO — лазерная эпиляция и косметология в Сосновоборске</title>
+<meta name="description" content="Студия Лилии Аксёновой на Юности, 53. Выберите зоны лазерной эпиляции, рассчитайте стоимость курса и платежи без переплат.">
+<meta name="theme-color" content="#F8F4F2">
+<link rel="icon" href="mark.svg"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&amp;family=Onest:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/lenis@1.3.11/dist/lenis.min.js"></script>
+<script defer src="main.js"></script>
+</head>
+<body id="top">
+<svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<symbol id="up" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M2 12h19m-8-8 8 8-8 8"/></symbol>
+<symbol id="vk" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M0 5h4c.4 4.7 2.4 8.1 5.3 8.7V5h3.8v5c2.8-.3 4.9-2.7 5.7-5h4c-.6 3.2-3 5.8-5.1 6.9 2.1.9 5.1 3.2 6.3 7.1h-4.4c-.9-2.4-3.1-4.5-6.5-4.8V19C4.9 19 .3 13.4 0 5"/></symbol>
+</svg>
+<header><div class="wrap bar">
+<a class="brand" href="#top"><img src="mark.svg" alt=""><span>AKSENOVA<small>STUDIO</small></span></a>
+<nav id="menu"><a href="#combo">Конструктор комбо</a><a href="#services">Услуги</a><a href="#course">Как проходит курс</a><a href="#faq">Вопросы</a><a href="#contacts">Контакты</a></nav>
+<a class="book btn magnetic" href="https://vk.me/aksenova_cosmetology" target="_blank" rel="noopener">Записаться <svg><use href="#up"/></svg></a>
+<button class="menu" aria-label="Меню" aria-expanded="false" aria-controls="menu"></button>
+</div></header>
+<main>
+<section class="hero wrap">
+<canvas aria-hidden="true"></canvas>
+<div class="intro">
+<div class="index"><b>01</b> / <span>Сосновоборск • ул. Юности, 53</span></div>
+<h1>Лазерная эпиляция <span>и&nbsp;эстетическая косметология</span> <em>в&nbsp;Сосновоборске</em></h1>
+<p>Гладкая кожа на&nbsp;охлаждающем лазере Medictus ICE&nbsp;COOL, естественная контурная пластика губ и&nbsp;коррекция фигуры в&nbsp;студии Лилии Аксёновой</p>
+<div class="facts">
+<div><svg viewBox="0 0 32 32"><rect x="2" y="6" width="28" height="20" rx="5"/><path d="M2 12h28M7 21h6"/></svg><strong>0% РАССРОЧКА</strong>от&nbsp;студии без&nbsp;банков</div>
+<div><svg viewBox="0 0 32 32"><path id="ice" d="M16 1v30M12 5l4 4 4-4M12 27l4-4 4 4"/><use href="#ice" transform="rotate(60 16 16)"/><use href="#ice" transform="rotate(120 16 16)"/></svg><strong>ICE COOL</strong>сапфировое охлаждение</div>
+<div><svg viewBox="0 0 32 32"><rect x="2" y="2" width="28" height="28" rx="9"/><use href="#vk" x="6" y="6" width="20" height="20"/></svg><strong>1 800+</strong>подписчиков в&nbsp;ВК</div>
+</div>
+<div class="actions"><a class="btn rose magnetic" href="#combo">Собрать комбо и&nbsp;рассрочку <svg><use href="#arrow"/></svg></a><a class="btn outline magnetic" href="https://vk.me/aksenova_cosmetology" target="_blank" rel="noopener"><svg><use href="#vk"/></svg> Написать Лилии в&nbsp;ВК</a></div>
+</div>
+<div class="gallery">
+<button class="photo" aria-label="Открыть фотографию" data-cursor="ТЯНУТЬ"><span class="motion">
+<img class="portrait active" src="assets/images/hero.jpg" fetchpriority="high" alt="Бьюти-портрет модели">
+<img src="assets/images/7581074.jpg" alt="Сеанс ухода в светлом кабинете косметолога">
+<img src="assets/images/7581077.jpg" alt="Уход за кожей лица">
+</span></button>
+<div class="count"><span>01</span><i></i>03</div>
+<div class="founder"><strong>Лилия Аксёнова</strong>Основатель студии<div>Запись на&nbsp;декабрь–январь открыта</div></div>
+<div class="arrows"><button aria-label="Назад"><svg><use href="#arrow"/></svg></button><button aria-label="Вперёд"><svg><use href="#arrow"/></svg></button></div>
+</div>
+</section>
+<section class="dark" id="combo"><div class="wrap block">
+<div class="index"><b>02</b> / Лазерная эпиляция</div><h2>Соберите своё комбо</h2>
+<div class="calc"><div><div class="switch plans" role="group" aria-label="Тариф">
+<button aria-pressed="false">Разовый визит</button><button aria-pressed="false">Курс 5 сеансов <span>−20%</span></button><button aria-pressed="true">Курс 8 сеансов <span>−30% + рассрочка 0%</span></button>
+</div><div class="zones"></div><small>Голени входят в&nbsp;зону «Ноги полностью». При выборе одной зоны другая снимается.</small></div>
+<aside aria-live="polite"><div id="result"></div><button class="btn rose magnetic" id="estimate">Зафиксировать условия в&nbsp;ВК <svg><use href="#up"/></svg></button></aside></div>
+</div></section>
+<section class="wrap block" id="services"><div class="index"><b>03</b> / Услуги</div><h2>Направления студии на&nbsp;Юности, 53</h2>
+<div class="grid"><button class="card" data-cursor="СМОТРЕТЬ" data-details="Можно выбрать одну зону или объединить несколько за&nbsp;визит. Стоимость каждой зоны и&nbsp;скидку на&nbsp;курс видно в&nbsp;конструкторе."><span class="motion"><img loading="lazy" src="assets/images/3985354.jpg" alt=""></span><span class="price">от&nbsp;790 ₽</span><span class="caption"><small>Medictus ICE COOL</small><strong>Лазерная эпиляция</strong></span><svg><use href="#up"/></svg></button><button class="card" data-cursor="СМОТРЕТЬ" data-details="Сначала обсудим, что хочется изменить — контур, симметрию или объём. Согласуем форму с&nbsp;учётом ваших черт и&nbsp;мимики."><span class="motion"><img loading="lazy" src="assets/images/3373716.jpg" alt=""></span><span class="price">от&nbsp;9 500 ₽</span><span class="caption"><small>Форма и&nbsp;объём</small><strong>Контурная пластика губ</strong></span><svg><use href="#up"/></svg></button><button class="card" data-cursor="СМОТРЕТЬ" data-details="На&nbsp;встрече выберем зону, обсудим ощущения во&nbsp;время процедуры и&nbsp;составим удобный график визитов."><span class="motion"><img loading="lazy" src="assets/images/3997985.jpg" alt=""></span><span class="price">от&nbsp;1 500 ₽</span><span class="caption"><small>Уход за&nbsp;телом</small><strong>Аппаратная коррекция фигуры</strong></span><svg><use href="#up"/></svg></button><button class="card" data-cursor="СМОТРЕТЬ" data-details="Расскажите, как кожа реагирует на&nbsp;привычный уход. Подберём процедуру и&nbsp;разберём, какие средства оставить в&nbsp;домашнем уходе."><span class="motion"><img loading="lazy" src="assets/images/7581077.jpg" alt=""></span><span class="price">от&nbsp;2 200 ₽</span><span class="caption"><small>Уход за&nbsp;лицом</small><strong>Эстетическая косметология</strong></span><svg><use href="#up"/></svg></button></div>
+</section>
+<section class="wrap block split" id="course"><div><div class="index"><b>04</b> / Этапы</div><h2>Как проходит курс эпиляции</h2></div>
+<div><div class="switch stages"><button aria-pressed="true">1-й визит</button><button aria-pressed="false">3-й визит</button><button aria-pressed="false">6–8-й визит</button></div><p aria-live="polite" id="stage"></p></div></section>
+<section class="wrap block split" id="faq"><div><div class="index"><b>05</b> / FAQ</div><h2>Частые вопросы</h2></div><div>
+<article><button aria-expanded="false">Как устроена рассрочка без&nbsp;банков?</button><div><p>Для курса из&nbsp;восьми сеансов делим стоимость со&nbsp;скидкой на&nbsp;три ежемесячных платежа. Даты согласуем с&nbsp;Лилией. Процентов и&nbsp;банковской заявки нет.</p></div></article><article><button aria-expanded="false">Что чувствуется во&nbsp;время эпиляции ICE COOL?</button><div><p>Сапфировая насадка охлаждает кожу. Импульс может ощущаться как тепло или короткое покалывание. Если некомфортно, сразу скажите об&nbsp;этом специалисту.</p></div></article><article><button aria-expanded="false">Можно ли сохранить естественную форму губ?</button><div><p>Да, это можно обсудить на&nbsp;консультации. Покажите, какую часть контура хотелось бы подчеркнуть и&nbsp;что точно хочется оставить без&nbsp;изменений.</p></div></article><article><button aria-expanded="false">Как подготовиться к&nbsp;первому визиту?</button><div><p>При записи укажите зоны и&nbsp;расскажите, когда и&nbsp;как в&nbsp;последний раз удаляли волосы. Лилия уточнит детали и&nbsp;пришлёт памятку по&nbsp;подготовке.</p></div></article>
+</div></section>
+</main>
+<footer class="dark" id="contacts"><div class="wrap block"><div class="index"><b>06</b> / Контакты</div><h2>г. Сосновоборск, ул. Юности, 53</h2><div class="actions"><a class="btn rose magnetic" href="https://vk.me/aksenova_cosmetology">Написать Лилии в&nbsp;ВК <svg><use href="#up"/></svg></a><a href="https://vk.ru/aksenova_cosmetology">Сообщество студии ↗</a><a href="#top">Наверх ↑</a></div><small>Имеются противопоказания. Необходима консультация специалиста. Фотографии иллюстративные.</small></div></footer>
+<dialog data-lenis-prevent aria-label="Подробности"><button class="close" aria-label="Закрыть">×</button><div id="content"></div></dialog><div class="aura"></div>
+</body></html>
+
